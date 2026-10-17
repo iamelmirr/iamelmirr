@@ -25,7 +25,7 @@ strategy builder, backtests across 7 exchanges and 350+ pairs, live orders and P
 <sub>Next.js 15 · Go · WebSockets · PostgreSQL · ClickHouse · Redis</sub>
 
 **[BosniaAir](https://bosniaair.vercel.app)**, real-time air quality for cities in Bosnia and Herzegovina, with forecasts and health advice.<br>
-[Code](https://github.com/iamelmirr/bosniaair) · <sub>Next.js · TypeScript · public JSON API</sub>
+<sub>Next.js · TypeScript · public JSON API · <a href="https://github.com/iamelmirr/bosniaair">source on GitHub</a></sub>
 
 **[Nutrilux](https://www.nutrilux.ba)**, web shop for a sports nutrition brand: catalogue, cart, checkout, content the client edits.<br>
 <sub>Next.js · TypeScript · Sanity</sub>
