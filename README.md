@@ -42,7 +42,7 @@ Case files with the problem, the decisions and the result: [itselmotech.com/elmi
 ## Stack
 
 **Frontend** TypeScript, React, Next.js, React Native (Expo), Tailwind<br>
-**Backend** Node.js (Fastify, Express), Python (FastAPI, Pydantic), Go, REST, WebSockets<br>
+**Backend** Node.js (Fastify, Express), Python (FastAPI, Pydantic), Go, PHP, REST, WebSockets<br>
 **Data** PostgreSQL, MySQL, Redis, ClickHouse<br>
 **AI** LLM agents and tool calling, RAG (embeddings, vector search), OpenAI and Anthropic APIs, n8n<br>
 **Infra** Docker, Linux, nginx, CI/CD, AWS, Vercel
